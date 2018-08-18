@@ -1,0 +1,22 @@
+## 2018-08-18
+What we did:
+- coding session to onboard new members
+
+## 2018-08-11
+What we discussed:
+- that we should tackle a smaller problem than real estate first to make it easier to learn while we are still gaining insights into the real estate ecosystem
+- this smaller problem is: a smart contract that allows for a transaction between two parties, 
+but with a trusted third party that verifies the identity of the parties 
+and could step in as an arbitrator in case of disputes.
+
+What we did:
+- coding session: see repo
+
+## 2018-08-04
+What we discussed:
+- the idea of participating in the "Real Estate Blockchain Competition" as a group came up
+- how we can "onboard" new group members while having a core-team that develops our ideas further by giving introductory coding sessions to new members in parallel.
+
+What we did:
+- our first small coding session
+
