@@ -10,7 +10,7 @@ but with a trusted third party that verifies the identity of the parties
 and could step in as an arbitrator in case of disputes.
 
 What we did:
-- coding session: see repo
+- coding session: started with [TransactionWithThirdParty](https://github.com/RealizingBlockchain/another-repo1/blob/master/meetup_11_August_2018.sol)
 
 ## 2018-08-04
 What we discussed:
@@ -19,4 +19,3 @@ What we discussed:
 
 What we did:
 - our first small coding session
-
