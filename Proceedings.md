@@ -7,6 +7,7 @@ What we talked about:
 
 We started to work on a smart contract on Solidity to achieve payment transaction PoC for a Dentist who wants to accept crypto.
 We prepared basic requirements + start writing a code, testing with Remix and Metamask.
+here is a flow diagram of the simple transaction project. Changes can be done if you follow this [link](https://drive.google.com/file/d/1l2aGwEq_ixEq7JXabvmqeMyfT6elwQeo/view?usp=sharing)
 
 ## 2018-08-18
 What we did:
