@@ -1,3 +1,6 @@
+## 2018-09-01
+What we talked about:
+
 ## 2018-08-18
 What we did:
 - coding session to onboard new members
