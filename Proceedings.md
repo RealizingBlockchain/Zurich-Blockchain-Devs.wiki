@@ -9,6 +9,8 @@ We started to work on a smart contract on Solidity to achieve payment transactio
 We prepared basic requirements + start writing a code, testing with Remix and Metamask.
 here is a flow diagram of the simple transaction project. Changes can be done if you follow this [link](https://drive.google.com/file/d/1l2aGwEq_ixEq7JXabvmqeMyfT6elwQeo/view?usp=sharing)
 
+![simple transaction MVP](https://drive.google.com/file/d/1TKIaysAqHLeOYC-GkUohzbH_wORNQP8V/view?usp=sharing)
+
 ## 2018-08-18
 What we did:
 - coding session to onboard new members
