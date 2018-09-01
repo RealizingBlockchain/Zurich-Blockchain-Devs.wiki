@@ -1,5 +1,12 @@
 ## 2018-09-01
 What we talked about:
+ - how is blockchain ecosystem similar to computers in early stages
+ - what we can achieve during our early meetup session (real estate/paymant smart contract)
+ - we discussed possibilities for a long term plan of the meetup group (remote work, place where to meet etc.)
+ - how to be organized (Telegram "Zurich Blockchain Developers - Advanced", Slack, this github)
+
+We started to work on a smart contract on Solidity to achieve payment transaction PoC for a Dentist who wants to accept crypto.
+We prepared basic requirements + start writing a code, testing with Remix and Metamask.
 
 ## 2018-08-18
 What we did:
