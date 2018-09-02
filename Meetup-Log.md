@@ -1,6 +1,13 @@
 ## 2018-09-01
+
 What we talked about:
- - Gauging the state of the blockchain ecosystem by comparing it to the evolution of the modern computer.
+ 
+- Gauging the state of the blockchain ecosystem by comparing it to the evolution of the modern computer.
+We found that comparing the parts that make up a blockchain to the parts that make up our computers helps to understand where blockchains are headed, what advancements we should be on the lookout for, and what we should invest our energy into developing.
+
+If this idea makes sense to you and you'd like to help develop it, you're most welcome to!
+
+[Computers VS Blockchains - Repo](https://github.com/RealizingBlockchain/Computers-VS-Blockchains/blob/master/README.md)
 
  - what we can achieve during our early meetup session (real estate/paymant smart contract)
  - we discussed possibilities for a long term plan of the meetup group (remote work, place where to meet etc.)
