@@ -3,6 +3,7 @@
 What we talked about:
  
 - Gauging the state of the blockchain ecosystem by comparing it to the evolution of the modern computer.
+
 We found that comparing the parts that make up a blockchain to the parts that make up our computers helps to understand where blockchains are headed, what advancements we should be on the lookout for, and what we should invest our energy into developing.
 
 If this idea makes sense to you and you'd like to help develop it, you're most welcome to!
