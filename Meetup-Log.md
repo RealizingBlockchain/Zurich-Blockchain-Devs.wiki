@@ -2,7 +2,7 @@
 
 What we talked about:
  
-- Gauging the state of the blockchain ecosystem by comparing it to the evolution of the modern computer.
+ - Gauging the state of the blockchain ecosystem by comparing it to the evolution of the modern computer.
 
 We found that comparing the parts that make up a blockchain to the parts that make up our computers helps to understand where blockchains are headed, what advancements we should be on the lookout for, and what we should invest our energy into developing.
 
@@ -38,10 +38,10 @@ This means that while the advanced and familiar group gets to focus on their wor
 We're looking for the best chat tool to communicate with about the development in the repo, and we're currently mainly contemplating between Discord (many awesome features) and Slack (Threads for each message + awesome features).
 (Come on Discord, implement threads already, it's not proprietary and it will bring you a ton a business!), had to express my frustrations there.
 
--We started to work on a Solidity smart contract to achieve payment transaction PoC for a Dentist who wants to accept crypto but used it mostly to teach solidity, so in-case you're looking for a correlation between the flow chart and smart contract and can't really find one, we need you in our group 🥇
+ - We started to work on a Solidity smart contract to achieve payment transaction PoC for a Dentist who wants to accept crypto but used it mostly to teach solidity, so in-case you're looking for a correlation between the flow chart and smart contract and can't really find one, we need you in our group 🥇
 We prepared basic requirements + started writing a code, testing with Remix and Metamask.
 
-Here is a flow diagram of the simple transaction project. Changes can be done if you follow this [link](https://drive.google.com/file/d/1l2aGwEq_ixEq7JXabvmqeMyfT6elwQeo/view?usp=sharing)
+ - Here is a flow diagram of the simple transaction project. Changes can be done if you follow this [link](https://drive.google.com/file/d/1l2aGwEq_ixEq7JXabvmqeMyfT6elwQeo/view?usp=sharing)
 
 ![simple transaction MVP](https://github.com/RealizingBlockchain/Zurich-meetup-solidity-examples/blob/master/simple%20blockchain%20transaction.jpg)
 
