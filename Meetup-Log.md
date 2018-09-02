@@ -10,13 +10,38 @@ If this idea makes sense to you and you'd like to help develop it, you're most w
 
 [Computers VS Blockchains - Repo](https://github.com/RealizingBlockchain/Computers-VS-Blockchains/blob/master/README.md)
 
- - what we can achieve during our early meetup session (real estate/paymant smart contract)
+ - what we can achieve during our early meetup session (real estate/payment smart contract)
+
+The idea of competing in blockchain related bounties and competitions is a very welcome idea by everyone as it helps to create momentum, practice, and unity where we need it most.
+The only draw-back with competitions is that they are fairly complex so we decided to chase smaller goals first so we don't risk loosing momentum in our group.
+Our initial idea is to facilitate a C2B (client to business) transaction in the form of crypto for service while we act as the third party that insures there are no disputes by the end of the service.
+You can find a flow chart below that describes the flow of an MVP (minimal viable product) although I'll try to expand on the flow chart to explain what UI's need to be developed and when notifications of advancement are invoked and received.
+We basically want to put together all the parts that are needed to  facilitate such a transaction gracefully and securely and we are completely open minded about how the process should be constructed and are currently tending towards incorporating an escrow, which we will be until the contract and UI is ready to be used by unrelated parties.
+We would need to create the solidity contract, build a UI for it, deploy it and use it, not as simple as it sounds..
+
  - we discussed possibilities for a long term plan of the meetup group (remote work, place where to meet etc.)
+
+*We agreed that we would need to concentrate our effort and reduce energy losses in the overall structure of the group in order to be productive enough to survive the blockchain drought and even excel in it.
+
+*We took a comparison from the Tesla car company that I like to make where unlike an internal combustion engine that produces plenty of heat waste, battery powered cars loose a lot of range when they need to keep the batteries and cabin warm in cold weather. To reduce these losses, Tesla cars try to capture as much waste heat off moving and static parts as possible.
+At the end, we want to make sure that this group serves the people that join it and contribute to it, it is your group.
+
+*We will establish a core team and work to incorporate our members into it.
+This means that while the advanced and familiar group gets to focus on their work, joining members are helped by some of us to get up to speed so they can begin contributing to our development to the benefit of them and of all. (super poetic)
+
+*We will also concentrate our efforts around GitHub, again, so we don't loose efficiency because of a lack of collaboration and communication outside of the meetup itself or with those that cannot attend our meetups. Everyone's welcome to contribute to our repository.
+
+*It's really important that we keep both the Wednesday and Saturday groups in sync so we don't loose energy there. 
+
  - how to be organized (Telegram "Zurich Blockchain Developers - Advanced", Slack, this github)
 
-We started to work on a smart contract on Solidity to achieve payment transaction PoC for a Dentist who wants to accept crypto.
-We prepared basic requirements + start writing a code, testing with Remix and Metamask.
-here is a flow diagram of the simple transaction project. Changes can be done if you follow this [link](https://drive.google.com/file/d/1l2aGwEq_ixEq7JXabvmqeMyfT6elwQeo/view?usp=sharing)
+We're looking for the best chat tool to communicate with about the development in the repo, and we're currently mainly contemplating between Discord (many awesome features) and Slack (Threads for each message + awesome features).
+(Come on Discord, implement threads already, it's not proprietary and it will bring you a ton a business!), had to express my frustrations there.
+
+-We started to work on a Solidity smart contract to achieve payment transaction PoC for a Dentist who wants to accept crypto but used it mostly to teach solidity, so in-case you're looking for a correlation between the flow chart and smart contract and can't really find one, we need you in our group 🥇
+We prepared basic requirements + started writing a code, testing with Remix and Metamask.
+
+Here is a flow diagram of the simple transaction project. Changes can be done if you follow this [link](https://drive.google.com/file/d/1l2aGwEq_ixEq7JXabvmqeMyfT6elwQeo/view?usp=sharing)
 
 ![simple transaction MVP](https://github.com/RealizingBlockchain/Zurich-meetup-solidity-examples/blob/master/simple%20blockchain%20transaction.jpg)
 
