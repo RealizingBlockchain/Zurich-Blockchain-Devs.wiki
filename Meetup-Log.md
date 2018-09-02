@@ -1,6 +1,7 @@
 ## 2018-09-01
 What we talked about:
- - how is blockchain ecosystem similar to computers in early stages
+ - Gauging the state of the blockchain ecosystem by comparing it to the evolution of the modern computer.
+
  - what we can achieve during our early meetup session (real estate/paymant smart contract)
  - we discussed possibilities for a long term plan of the meetup group (remote work, place where to meet etc.)
  - how to be organized (Telegram "Zurich Blockchain Developers - Advanced", Slack, this github)
