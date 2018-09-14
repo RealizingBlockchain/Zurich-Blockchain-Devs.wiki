@@ -1,3 +1,12 @@
+## 2018-09-12
+
+### Smart Contract Best Practices and Debugging with Dean Eigenmann
+
+- We went over a (very!) flawed smart contract designed to teach smart contract security best practices and what not to do when building on top of Ethereum.
+- All the materials from the evening can be found **[here](https://github.com/RealizingBlockchain/Zurich-Blockchain-Devs/tree/master/Smart-Contract-Best-Practices)**
+- I've added some of our observations to the [Lottery Contract Problems](https://github.com/RealizingBlockchain/Zurich-Blockchain-Devs/tree/master/Smart-Contract-Best-Practices), please add more of yours if I've missed anything.
+
+
 ## 2018-09-01
 
 What we talked about:
