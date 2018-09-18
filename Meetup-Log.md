@@ -1,5 +1,6 @@
 ## 2018-09-15
-- Looking through our designs from Saturday 2018-09-1, we realized that the escrow contract we figured would be an easy first project is a great place to start and is actually part of a bigger picture.
+
+Looking through our designs from Saturday 2018-09-1, we realized that the escrow contract we figured would be an easy first project is a great place to start and is actually part of a bigger picture.
 
 - The little picture:
 
@@ -12,7 +13,7 @@ If the escrow fails to authorize the payment? The payment should probably be rev
 Users at this point use their own wallets and interact with digital money. We can, to reduce exposure to volatility, convert fiat somehow on both edges or charge an extra margin from the buyer to compensate for market fluctuations.
 I know these are both ugly solutions, but while things are gradually getting better, that's the best we got my fellow blockchain devs 👍 
 
-Front end:
+Front-end:
 
 How do we implement that into the front end? Well, you know, it needs to be easy to use and pretty :D
 
