@@ -1,13 +1,10 @@
-
-
-
 ## 2018-09-15
-- Looking through the design we designed Saturday 2018-09-1, we realized that the escrow contract we are figured would be an easy first project is a great place to start and is actually part of a bigger picture.
+- Looking through our designs from Saturday 2018-09-1, we realized that the escrow contract we figured would be an easy first project is a great place to start and is actually part of a bigger picture.
 
 - The little picture:
 
-Currently we'd like to create a simple contract that routes a payment and enables or requires an escrow to intervene in order for the payment to be processed.
-While this may sound trivial, here are some features to consider for the front and back ends.
+Currently we'd like to create a simple contract that routes a simple case payment that enables or requires an escrow to intervene in order for the payment to be processed in a trust-less manner.
+While this may sound trivial, here are some features to consider in the front and back ends.
 
 Back-end: 
 If the escrow fails to authorize the payment? The payment should probably be reversible by the client after a certain amount of blocks.
