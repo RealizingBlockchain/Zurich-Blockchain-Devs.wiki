@@ -1,3 +1,59 @@
+
+
+
+## 2018-09-15
+- Looking through the design we designed Saturday 2018-09-1, we realized that the escrow contract we are figured would be an easy first project is a great place to start and is actually part of a bigger picture.
+
+- The little picture:
+
+Currently we'd like to create a simple contract that routes a payment and enables or requires an escrow to intervene in order for the payment to be processed.
+While this may sound trivial, here are some features to consider for the front and back ends.
+
+Back-end: 
+If the escrow fails to authorize the payment? The payment should probably be reversible by the client after a certain amount of blocks.
+
+Users at this point use their own wallets and interact with digital money. We can, to reduce exposure to volatility, convert fiat somehow on both edges or charge an extra margin from the buyer to compensate for market fluctuations.
+I know these are both ugly solutions, but while things are gradually getting better, that's the best we got my fellow blockchain devs 👍 
+
+Front end:
+
+How do we implement that into the front end? Well, you know, it needs to be easy to use and pretty :D
+
+- The bigger picture:
+Depending on the type of transaction, the transacted amount, the provided service, legalities and the preferences of the interacting parties, we may want to use different payment models.
+Either the users preference, type of service, size of TX, regulatory or logical requirements of a TX would indicate to the contract what route the money would take.
+We would need to create a UI as well to give convenient access to all interacting parties, including but not limited to the: service provider, consumer, escrow and oversight parties.
+
+Examples:
+Buying coffee - uses direct payment without time lock or escrow functionality.
+
+second hand car - uses agreed upon time lock duration that will only charge escrow services in-case a dispute is opened by one of the parties.
+
+Real estate - uses escrow that verifies all legal obligations were met.
+
+
+
+
+Model 1: Buying a cup of coffee. direct payment, no delay, no escrow, (most likely free service)
+Low payment, 0 delay, no legal implication, low mistrust, no intervention dispute management, etc...
+This is a very simple TX and is the most common type of payment. You basically pay for something small, and in case of a breach of trust, interacting parties can settle the dispute or involve the authorities to mediate.
+Even if dispute settling fails, the amount lost is not significant enough to cause much harm to any of the parties.
+
+We can also create a dispute settling mechanism where a sum is entrusted with the escrow in case of a post direct payment dispute.
+
+
+Model 2: Buying a used car. Payment can have a time lock that both parties can agree on and settlement only goes to escrow in case a dispute is submitted by one of the interacting parties (could include the escrow). 
+
+Model 3: Buying a house. Payment can only be processed once all legal and regulatory obligations are fulfilled and therefor must be authorized by the escrow.
+
+
+Of course, some will insist that many of the escrow services can be automated.
+We are open to that and would like to implement those features, but those features add an incredible amount of complexity that we can't overcome at this point. We want to keep it simple and we want to build something that someone can actually use, whether it's complete, partially flawed or not. 
+
+We also prefer to KYC all service providers and consumers on our platform to create a trusted environment and to keep things simple for now.
+
+- You can check out the material from two weeks ago where you'll find the plans for building this module.
+
 ## 2018-09-12
 
 ### Smart Contract Best Practices and Debugging with Dean Eigenmann
