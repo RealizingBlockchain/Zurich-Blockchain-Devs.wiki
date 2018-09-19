@@ -1,10 +1,11 @@
 ## 2018-09-15
 
-Looking through our designs from Saturday 2018-09-1, we realized that the escrow contract we figured would be an easy first project is a great place to start and is actually part of a bigger picture.
+Looking through our designs from Saturday 2018-09-1, we realized that the simple escrow project which is a great place to start, is actually part of a bigger picture.
 
 - The little picture:
 
-Currently we'd like to create a simple contract that routes a simple case payment that enables or requires an escrow to intervene in order for the payment to be processed in a trust-less manner.
+Currently we'd like to take on simple project with a clear use-case.
+We agreed to create an escrow contract that routes a payment with an escrow that must intermediate in order for the payment to be processed in a trust-less manner.
 While this may sound trivial, here are some features to consider in the front and back ends.
 
 Back-end: 
