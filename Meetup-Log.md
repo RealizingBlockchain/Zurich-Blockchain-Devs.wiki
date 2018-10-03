@@ -1,3 +1,51 @@
+
+## 2018-10-03
+
+## 2018-09-29
+
+As our meetups mature and our objectives become clearer, we're able to get down to coding much faster.
+First we took some time to discuss what we wanted to achieve in this session, then we separated into groups according to what participants preferred to tackle within the parameters we agreed on earlier.
+
+As we discussed in previous meetups, because payments are at the core of most blockchain services, we decided that an adequate first project would be a very simple full stack blockchain payment solution that has a user friendly UI for all participants.
+While payments may seem like a relatively trivial issue, there are many aspects to take into consideration.
+
+How can the consumer trust the provider? 
+What should be the process for small payments compared to large ones?
+How can we accommodate payments that require regulatory compliance? 
+How can we simplify the process?
+.
+.
+.
+
+So we tried to break down most of these scenarios in order to figure out what are the fundamental payment systems that we'd need to construct and they seemed to fall into three main categories in order to satisfy trust facilitation as well as legal compliance.
+I'll break down the payment routes again since we've formulated and understood them much better at this stage and summarized them once again before getting down to code and design:
+
+1. Consumer pays directly to provider.
+This payment form has the main advantage of being as quick as the finality (TX confirmation time) of the hosting blockchain, but lacks any way of protecting the consumer in case of a post purchase dispute.
+One way around this issue would be to require allow a service provider that wants to facilitate trust, to stake the amount of value that would be considered satisfactory to compensate consumers in case of a dispute but this is difficult to estimate and would need to be adjusted on a case by case basis.
+
+2. Consumers funds are timelocked for an agreed upon period.
+This would give both consumers and service providers the chance to create a claim that would automatically involve a trusted 3rd party that would settle the dispute either way. The main advantage of this method is that if no dispute arises, it is as cheap to utilize as sending a direct payment.
+If sufficient value is staked, as discussed in the first payment method, then the payment can go through immediately and a dispute can still be issued by the consumer for a certain period of time (this period indicates the amount of value the provider needs to stake according to the volume of services they may provide during this period. Here we're getting into the logic of insurance and I will refer to it as that from here on).
+
+3. Consumers funds are only processed with regulating party's consent.
+Payments that always require regulatory compliance, such as real estate deals, require the consent of several parties before they should be finalized.
+Lawyers, notaries, government offices and other participants, must approve the transfer of ownership of real estate properties. We can accommodate this by putting a 3rd party in charge of clearing the TX only once they verify that all the requirements, whatever they may be, have been satisfied. 
+
+Being able to accommodated within the same platform such a broad set of TX's is powerful!
+It basically means that we're creating a single platform that can process basic payments, as well as insured payments, and also payments that require legal compliance.
+
+After agreeing on all of this we set out to start building it.
+We decided to split the teams into from and back end work.
+
+The front end team, led by Lucky, created the first drafts for the design of the payment app and they look excellent.
+The front end web UI was postponed until we figure out what elements we need to build.  
+You can find them [here.] (https://github.com/RealizingBlockchain/Payment-Infrastructure/tree/master/frontend/mock-ups)
+
+The back end team decided that it's necessary to build first the smart contract in order to figure out how to construct the back end with the web3 elements that are needed to communicate with the Ethereum blockchain.
+They ended up creating a skeleton contract that defined the functions and variables that the dApp would require to perform its task. Of course, this will change tremendously as we tackle solidity specifics as well as discover new efficient ways to perform our tasks as well as add all the extra features some of which I have discussed in later comments on the solidity code.
+You can find the history of this file [here.](https://github.com/RealizingBlockchain/Payment-Infrastructure/commits/master/backend/contracts/payments.sol)
+
 ## 2018-09-15
 
 Looking through our designs from Saturday 2018-09-1, we realized that the simple escrow project which is a great place to start, is actually part of a bigger picture.
