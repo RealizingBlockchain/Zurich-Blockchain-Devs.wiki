@@ -1,10 +1,20 @@
 
 ## 2018-10-03
 
+This meetup was focused on learning solidity and web3.
+We took the skeleton contract that was created in the previous Saturday meetup and dressed it with some organs. :P
+We once again, broke the session up into teams where most of us worked on the implementing the smart contract while Chris focused on beginning to implement some of the front end elements we distinguished in the mockups during the Saturday meetup.
+The team that began to implement some of the functions in the smart contract, rearranged some of the data structures to accommodate the notorious limitations of solidity and it was somewhat comical I'd say.
+
+You can find the history of this file [here](https://github.com/RealizingBlockchain/Payment-Infrastructure/commits/master/backend/contracts/payments.sol).
+
+We'll try to add more comments beside the code to make the process more understandable and educational.
+
 ## 2018-09-29
 
 As our meetups mature and our objectives become clearer, we're able to get down to coding much faster.
 First we took some time to discuss what we wanted to achieve in this session, then we separated into groups according to what participants preferred to tackle within the parameters we agreed on earlier.
+We were also very glad have a co-founder of the Corda blockchain project hang out with us during our session and tell us a bit about this very interesting new system.
 
 As we discussed in previous meetups, because payments are at the core of most blockchain services, we decided that an adequate first project would be a very simple full stack blockchain payment solution that has a user friendly UI for all participants.
 While payments may seem like a relatively trivial issue, there are many aspects to take into consideration.
@@ -40,11 +50,14 @@ We decided to split the teams into from and back end work.
 
 The front end team, led by Lucky, created the first drafts for the design of the payment app and they look excellent.
 The front end web UI was postponed until we figure out what elements we need to build.  
-You can find them [here.] (https://github.com/RealizingBlockchain/Payment-Infrastructure/tree/master/frontend/mock-ups)
+You can find them [here] (https://github.com/RealizingBlockchain/Payment-Infrastructure/tree/master/frontend/mock-ups).
 
-The back end team decided that it's necessary to build first the smart contract in order to figure out how to construct the back end with the web3 elements that are needed to communicate with the Ethereum blockchain.
+The back end team, led by Dominik, decided that it's necessary to build first the smart contract in order to figure out how to construct the back end with the web3 elements that are needed to communicate with the Ethereum blockchain.
 They ended up creating a skeleton contract that defined the functions and variables that the dApp would require to perform its task. Of course, this will change tremendously as we tackle solidity specifics as well as discover new efficient ways to perform our tasks as well as add all the extra features some of which I have discussed in later comments on the solidity code.
-You can find the history of this file [here.](https://github.com/RealizingBlockchain/Payment-Infrastructure/commits/master/backend/contracts/payments.sol)
+You can find the history of this file [here](https://github.com/RealizingBlockchain/Payment-Infrastructure/commits/master/backend/contracts/payments.sol).
+
+Tomas Hanak who specializes in Java started to implement the web3j (Java based web3 library) that is required to communicate between the back end and the contract, and I was impressed how quickly he managed to put it together.
+You can find that [here](https://github.com/RealizingBlockchain/Payment-Infrastructure/tree/master/backend/application-servers/payment-backend-java).
 
 ## 2018-09-15
 
