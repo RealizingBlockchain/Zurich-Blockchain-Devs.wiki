@@ -50,7 +50,7 @@ We decided to split the teams into from and back end work.
 
 The front end team, led by Lucky, created the first drafts for the design of the payment app and they look excellent.
 The front end web UI was postponed until we figure out what elements we need to build.  
-You can find them [here] (https://github.com/RealizingBlockchain/Payment-Infrastructure/tree/master/frontend/mock-ups).
+You can find them [here](https://github.com/RealizingBlockchain/Payment-Infrastructure/tree/master/frontend/mock-ups).
 
 The back end team, led by Dominik, decided that it's necessary to build first the smart contract in order to figure out how to construct the back end with the web3 elements that are needed to communicate with the Ethereum blockchain.
 They ended up creating a skeleton contract that defined the functions and variables that the dApp would require to perform its task. Of course, this will change tremendously as we tackle solidity specifics as well as discover new efficient ways to perform our tasks as well as add all the extra features some of which I have discussed in later comments on the solidity code.
